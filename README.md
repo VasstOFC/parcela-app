@@ -4,7 +4,7 @@
 
 Launcher i mod do wspólnej gry w The Sims 4, do 8 osób. Wersja testowa.
 
-**[Pobierz najnowszą wersję](https://github.com/VasstOFC/parcela-app/releases/latest)** (plik `Parcela-Setup`, Windows 64-bit). Następne wersje Parcela pobiera sama.
+**[Strona Parceli](https://vasstofc.github.io/parcela-app/)** z opisem i instalatorem dla Windows. Następne wersje Parcela pobiera sama.
 
 Instalator nie jest podpisany, więc Windows może pokazać ostrzeżenie. Każdy gracz musi mieć własną grę i tę samą jej wersję.
 
