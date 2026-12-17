@@ -1,32 +1,15 @@
 {
-  "version": "1.2.1",
-  "date": "2026-12-16",
+  "version": "1.3.0",
+  "date": "2026-12-17",
   "notes": [
-    "🎮 Synchronizacja rozgrywki (mod)",
-    "F2 (tryb kupowania) — stawianie, przesuwanie i sprzedaż obiektów zsynchronizowane między graczami w niemal rzeczywistym czasie. Mechanizm „lokalnie najpierw, host poprawia” z cofaniem przy odmowie",
-    "F3 (tryb budowania) — blokada na tury (jeden gracz na raz), po wyjściu automatyczny resync zapisu",
-    "Simowie — pozycja, czynności i potrzeby synchronizowane co 0.3s. Gracz steruje swoim Simem swobodnie, host koryguje rozbieżności",
-    "Interakcje — kolejkowanie poleceń z menu kołowego, przejmowanie Simów (drive), obsługa polecenia, anulowania i menu czynności",
-    "Fundusze — synchronizacja pieniędzy z wykrywaniem cheatów (motherlode itp.), próg 100§ żeby nie reagować na drobne wahania. Naprawiony bug podwójnego liczenia przy wymianie drzwi w F2",
-    "Zegar — optymistyczna zmiana prędkości bez migotania (klawisze 1/2/3 reagują natychmiast)",
-    "🏠 Lobby i launcher",
-    "Gate (bramka startu) — fingerprint synchronizacji + potwierdzenie przez każdego gracza klawiszem czasu przed ruszeniem gry",
-    "Uprawnienia hosta — kupowanie, sprzedawanie, zmiana czasu, sterowanie cudzym Simem, limit budżetu. Host konfiguruje per gracz",
-    "Kompaktowa galeria dodatków — zamiast tabeli chipy/tagi pogrupowane wg typu (EP/GP/SP/FP), kolorowane: zielony = wszyscy mają, pomarańczowy = część, czerwony = nikt",
-    "Pełne nazwy polskie dla EP01–EP19, GP01–GP12, SP01–SP43, FP01–FP03",
-    "Mniejsza wizualizacja graczy — logo, licznik i etykiety zmniejszone, by nie dominowały",
-    "🔧 Nakładka w grze (overlay)",
-    "Glassmorphism — szklane tło z ~80% przezroczystością",
-    "Konfiguracja pod F9 (alpha i blur)",
-    "Wykrywanie crashu launchera → wymuszona pauza w grze + powiadomienie",
-    "📦 Infrastruktura",
-    "Auto-update z GitHub (wzór Malvo: parcela-app releases)",
-    "NSIS installer per-user",
-    "GitHub Pages ze stroną pobierania",
-    "Fake-host.js do testowania gościa solo (z prawdziwymi save'ami)",
-    "System newsów w pokoju (kto dołączył, wyszedł, zmiana uprawnień)"
+    "Goście widzą obraz gry hosta: te same ruchy, animacje i rozmowy, a nie ich przybliżenie (nowość do sprawdzenia we dwoje; host może ją wyłączyć komendą parcela.obraz false)",
+    "Anulowanie czynności w grze gościa anuluje ją też u hosta",
+    "Rzeczy na stołach, blatach i półkach trafiają we właściwe miejsce",
+    "Zmiany ścian, podłóg i dachu hosta naprawdę trafiają do zapisu, a potem do wszystkich",
+    "Samo kupowanie (F2) nie blokuje już trybu budowania",
+    "Ściany może zmieniać tylko host, gość dostaje od razu informację"
   ],
-  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v1.2.1/Parcela-Setup-1.2.1.exe",
-  "size": 108898954,
-  "sha256": "fc04da8f99bebdc50e8c9e0f63de329777e94cd42f83f98d59cbe65db242e302"
+  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v1.3.0/Parcela-Setup-1.3.0.exe",
+  "size": 108911624,
+  "sha256": "3d3ba8e913cdb3a6c929969b04f066cc5e10e3e634e408d7f534aeba4829d776"
 }
