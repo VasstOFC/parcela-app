@@ -1,15 +1,11 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.2",
   "date": "2026-12-17",
   "notes": [
-    "Goście widzą obraz gry hosta: te same ruchy, animacje i rozmowy, a nie ich przybliżenie (nowość do sprawdzenia we dwoje; host może ją wyłączyć komendą parcela.obraz false)",
-    "Anulowanie czynności w grze gościa anuluje ją też u hosta",
-    "Rzeczy na stołach, blatach i półkach trafiają we właściwe miejsce",
-    "Zmiany ścian, podłóg i dachu hosta naprawdę trafiają do zapisu, a potem do wszystkich",
-    "Samo kupowanie (F2) nie blokuje już trybu budowania",
-    "Ściany może zmieniać tylko host, gość dostaje od razu informację"
+    "Gdy gość zmieni ściany, podłogę, tapetę albo dach, Parcela sama to cofa i oddaje pieniądze (meble działają jak dotąd)",
+    "Wydatki gościa na dom nie schodzą już ze wspólnych pieniędzy"
   ],
-  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v1.3.0/Parcela-Setup-1.3.0.exe",
-  "size": 108911624,
-  "sha256": "3d3ba8e913cdb3a6c929969b04f066cc5e10e3e634e408d7f534aeba4829d776"
+  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v1.3.2/Parcela-Setup-1.3.2.exe",
+  "size": 108909838,
+  "sha256": "cbd51b4b42429ae1da66bfa39f362a506e77fcf50663adc3a15a194edb65dae3"
 }
