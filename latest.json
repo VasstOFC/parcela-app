@@ -1,11 +1,13 @@
 {
-  "version": "1.3.2",
-  "date": "2026-12-17",
+  "version": "1.4.0",
+  "date": "2026-12-20",
   "notes": [
-    "Gdy gość zmieni ściany, podłogę, tapetę albo dach, Parcela sama to cofa i oddaje pieniądze (meble działają jak dotąd)",
-    "Wydatki gościa na dom nie schodzą już ze wspólnych pieniędzy"
+    "Budowanie zatrzymuje grę u wszystkich: każdy widzi, kto buduje, i nikt nie może wznowić czasu. Po wyjściu z trybu budowania gra rusza sama",
+    "Gość klika w świat hosta: menu kołowe buduje host, więc działa wszystko, co u niego jest (przechodnie, talerze, telefon), a opcje rozmów wybiera się normalnie",
+    "Okna z wyborem (oferta pracy, gotowanie, decyzje) dotyczące Sima gościa pokazują się jemu, a nie hostowi. Gdy gość wyjdzie, otwarte okna przejmuje host",
+    "Zmiana uprawnień gracza nie zatrzymuje już gry"
   ],
-  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v1.3.2/Parcela-Setup-1.3.2.exe",
-  "size": 108909838,
-  "sha256": "cbd51b4b42429ae1da66bfa39f362a506e77fcf50663adc3a15a194edb65dae3"
+  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v1.4.0/Parcela-Setup-1.4.0.exe",
+  "size": 108955975,
+  "sha256": "24855257993a876c843fa2b8eddba46a448893792ebeb603e2dd6354ca274c35"
 }
