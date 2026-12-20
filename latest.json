@@ -1,13 +1,16 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "date": "2026-12-20",
   "notes": [
-    "Budowanie zatrzymuje grę u wszystkich: każdy widzi, kto buduje, i nikt nie może wznowić czasu. Po wyjściu z trybu budowania gra rusza sama",
-    "Gość klika w świat hosta: menu kołowe buduje host, więc działa wszystko, co u niego jest (przechodnie, talerze, telefon), a opcje rozmów wybiera się normalnie",
-    "Okna z wyborem (oferta pracy, gotowanie, decyzje) dotyczące Sima gościa pokazują się jemu, a nie hostowi. Gdy gość wyjdzie, otwarte okna przejmuje host",
-    "Zmiana uprawnień gracza nie zatrzymuje już gry"
+    "Nowy wygląd launchera: zamiast zakładek panel pokazuje to, co ważne na danym etapie (start, pokój, gra). Ustawienia, zapis oraz dodatki i mody otwierają się osobno, przycisk „Wróć” albo Esc zamyka je",
+    "Ekran startowy sprawdza komputer w jednym miejscu: grę, moda, mody skryptowe i sieć VPN. Mody skryptowe włącza jeden przycisk, a stare ustawienia gry trafiają do kopii",
+    "„Dołącz ponownie” wraca do ostatniego pokoju na to samo miejsce, także po restarcie Parceli w trakcie gry",
+    "Kod pokoju skopiowany od znajomego wpisuje się sam",
+    "W pokoju widać pasek kroków startu i karty graczy z pingiem i zgodnością wersji",
+    "Host w trakcie gry widzi, kto którym Simem steruje, kto ogląda obraz hosta, ping i ostatni błąd moda u każdego. Obraz hosta wyłącza i włącza przycisk, a „Zbierz logi” zbiera Parcela.log od wszystkich do jednego folderu",
+    "Gość w trakcie gry dostaje ramkę „Co teraz” z instrukcją, listę ostatnich zdarzeń i przycisk „Wyślij logi do hosta”"
   ],
-  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v1.4.0/Parcela-Setup-1.4.0.exe",
-  "size": 108955975,
-  "sha256": "24855257993a876c843fa2b8eddba46a448893792ebeb603e2dd6354ca274c35"
+  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v1.5.0/Parcela-Setup-1.5.0.exe",
+  "size": 108966836,
+  "sha256": "c106ecedf4269f3cb1fbe4f4346e88d73f0942855671f3feb9a55c01be0803bf"
 }
