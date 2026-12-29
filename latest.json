@@ -1,13 +1,12 @@
 {
-  "version": "1.6.0",
-  "date": "2026-12-20",
+  "version": "1.6.5",
+  "date": "2026-12-29",
   "notes": [
-    "Budowanie zatrzymuje grę u wszystkich: każdy widzi, kto buduje, i nikt nie może wznowić czasu. Po wyjściu z trybu budowania gra rusza sama",
-    "Gość klika w świat hosta: menu kołowe buduje host, więc działa wszystko, co u niego jest (przechodnie, talerze, telefon), a opcje rozmów wybiera się normalnie",
-    "Okna z wyborem (oferta pracy, gotowanie, decyzje) dotyczące Sima gościa pokazują się jemu, a nie hostowi. Gdy gość wyjdzie, otwarte okna przejmuje host",
-    "Zmiana uprawnień gracza nie zatrzymuje już gry"
+    "Własny pasek tytułu okna z przyciskami minimalizuj, maksymalizuj i zamknij, w kolorach launchera",
+    "Nowa ilustracja domu na karcie: dachówki, deski, ogród, płotek i zachód słońca",
+    "Host może wybrać okładkę domu ze swoich zrzutów ekranu z gry (przycisk „Zmień okładkę” na karcie). Goście widzą ją na zaproszeniu i w pokoju"
   ],
-  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v1.6.0/Parcela-Setup-1.6.0.exe",
-  "size": 108965143,
-  "sha256": "fc56a9be2fcc3860905f477aeb713a2048d9a22599ff3677852c5fc93f2c5a25"
+  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v1.6.5/Parcela-Setup-1.6.5.exe",
+  "size": 108971805,
+  "sha256": "e8f2dd17eecec90ad5ed2e8ee565a77e6d6f9c64188397074f3cb8be6acffac5"
 }
