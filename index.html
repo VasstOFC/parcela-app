@@ -3,80 +3,192 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Parcela: szukamy współlokatorów do The Sims 4</title>
-<meta name="description" content="Darmowy launcher i mod, z którymi do ośmiu osób gra w The Sims 4 na jednym zapisie. Znajomi z tej samej sieci pukają do Twojego domu bez kodu. Wersja testowa dla Windows.">
-<meta property="og:title" content="Szukamy współlokatorów">
-<meta property="og:description" content="Dom w The Sims 4, osiem pokoi, umeblowany, czynsz zerowy.">
+<title>Parcela: The Sims 4 razem, na jednym zapisie</title>
+<meta name="description" content="Parcela to darmowy launcher i mod do The Sims 4. Do ośmiu osób wczytuje ten sam zapis i gra razem: wspólny czas, pieniądze i meble. Znajomi z tej samej sieci pukają do Twojego domu bez kodu.">
+<meta property="og:title" content="Parcela: The Sims 4 razem">
+<meta property="og:description" content="Jeden zapis, do ośmiu osób, wspólny czas i pieniądze. Darmowy launcher i mod dla Windows.">
 <meta property="og:image" content="https://vasstofc.github.io/parcela-app/assets/og.jpg">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#3f88bf">
+<meta name="theme-color" content="#121a3d">
 <link rel="icon" href="assets/logo.png">
-<link rel="preload" href="assets/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/golos-text-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="strona.css">
 </head>
 <body>
-<div class="sky"><img id="still" src="assets/dom.jpg" alt="" hidden><div id="scene" aria-hidden="true"></div></div>
+<a class="skip" href="#start">Przejdź do treści</a>
 
-<main>
-  <section class="ad" id="ogloszenie" data-step="0" data-hour="16.4">
-    <div class="sheet">
-      <p class="name"><img src="assets/logo.png" alt="" width="40" height="40"><b>Parcela</b><span id="ver">wersja testowa</span></p>
-      <h1>Szukamy współlokatorów</h1>
-      <p class="big">Dom w The Sims 4, osiem pokoi, umeblowany. Czynsz zerowy. Kuchnia czasem się pali.</p>
-      <p>Parcela to darmowy launcher i mod. Do ośmiu osób wczytuje ten sam zapis i gra razem: czas, pieniądze i meble są wspólne, a goście widzą grę hosta i klikają w nią jak u siebie. Od wersji 2.0 Parcela jest lekka (kilkanaście MB) i zaczyna się od ulicy, na której widać domy znajomych. To wciąż wersja testowa: część rzeczy dopiero sprawdzamy we dwoje.</p>
-      <a class="get" data-dl href="https://github.com/VasstOFC/parcela-app/releases/latest">Pobierz na Windows</a>
-      <p class="small">Windows 10 lub 11, 64-bit<span id="size"></span>. Grę każdy musi mieć własną.</p>
+<header class="top" id="top">
+  <a class="brand" href="#"><img src="assets/logo.png" alt="" width="30" height="30"><b>Parcela</b></a>
+  <nav aria-label="Strona">
+    <a href="#jak">Jak to działa</a>
+    <a href="#nakladka">Nakładka</a>
+    <a href="#pytania">Pytania</a>
+  </nav>
+  <button class="music" id="music" type="button" aria-pressed="false" title="Cicha muzyka w tle">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span id="musicWord">Muzyka</span>
+  </button>
+  <a class="btn small" data-dl href="https://github.com/VasstOFC/parcela-app/releases/latest">Pobierz</a>
+</header>
+
+<section class="hero" id="hero">
+  <div class="sky" id="sky" aria-hidden="true"></div>
+  <div class="hero-in">
+    <p class="kicker" id="kicker">Dobry wieczór</p>
+    <h1>Simsy we dwoje.<br><span>Albo w ośmioro.</span></h1>
+    <p class="lead">Parcela to darmowy launcher i mod do The Sims 4. Wczytujecie ten sam zapis i gracie w jednym domu: czas, pieniądze i meble są wspólne, a każdy klika jak u siebie.</p>
+    <div class="cta">
+      <a class="btn big" data-dl href="https://github.com/VasstOFC/parcela-app/releases/latest">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Pobierz za darmo
+      </a>
+      <a class="btn ghost" href="#jak">Zobacz, jak to działa</a>
     </div>
-    <div class="strips" id="strips" aria-hidden="true"></div>
+    <p class="fine"><span id="ver">Windows 10 i 11</span><span id="size"></span><span id="count"></span></p>
+  </div>
+  <div class="lane" id="lane" aria-hidden="true"></div>
+  <div class="road" aria-hidden="true"></div>
+</section>
+
+<main id="start">
+  <section class="facts" aria-label="W skrócie">
+    <div><b>8</b><span>osób w jednym domu</span></div>
+    <div><b>1</b><span>wspólny zapis gry</span></div>
+    <div><b>0 zł</b><span>bez kont i abonamentu</span></div>
+    <div><b id="mb">12 MB</b><span>lekki launcher</span></div>
   </section>
 
-  <section class="step" data-step="1" data-hour="17.67">
-    <div class="slip"><time>17:40</time><h2>Stawiasz dom</h2><p>Parcela zaczyna się na ulicy, a niebo nad nią jest takie jak za Twoim oknem. Na swojej działce stawiasz dom i wybierasz zapis gry. W oknach pali się na razie jedno światło.</p></div>
-  </section>
-  <section class="step" data-step="2" data-hour="18.5">
-    <div class="slip"><time>18:30</time><h2>Ktoś puka</h2><p>Znajomi w tej samej sieci widzą Twój dom na swojej ulicy i pukają do drzwi. Słyszysz dzwonek i wpuszczasz jednym kliknięciem. Reszta wrzuca do skrzynki kod z zaproszenia. Parcela od razu pokazuje, komu brakuje dodatku albo moda.</p></div>
-  </section>
-  <section class="step" data-step="3" data-hour="19.4">
-    <div class="slip"><time>19:20</time><h2>Wszyscy już są</h2><p>Tak nazywa się przycisk. Klikasz go, a każdy dostaje ten sam zapis. Parcela sprawdza, czy pliki są identyczne, i dopiero wtedy pozwala uruchomić grę.</p></div>
-  </section>
-  <section class="step" data-step="4" data-hour="20.6">
-    <div class="slip"><time>19:30</time><h2>Gracie</h2><p>Czas w grze stoi, dopóki ostatnia osoba się nie wczyta. Potem pauza i prędkość są wspólne, tak samo pieniądze i meble. Czat i powiadomienia są nad grą, pod klawiszem F9. Na koniec wieczoru Parcela robi pocztówkę: kto grał, jak długo i zrzuty ekranu z gry.</p></div>
+  <section class="show" id="jak">
+    <div class="head">
+      <p class="eyebrow">Launcher</p>
+      <h2>Zaczyna się od ulicy</h2>
+      <p class="sub">Niebo nad nią jest takie jak za Twoim oknem. Domy znajomych stoją obok Twojej działki, a w oknach świeci się po jednym świetle na każdego gracza.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Zrzuty ekranu">
+      <button role="tab" aria-selected="true" data-shot="street">Ulica</button>
+      <button role="tab" aria-selected="false" data-shot="knock">Pukanie</button>
+      <button role="tab" aria-selected="false" data-shot="room">Pokój</button>
+      <button role="tab" aria-selected="false" data-shot="card">Pocztówka</button>
+      <button role="tab" aria-selected="false" data-shot="day">Za dnia</button>
+    </div>
+    <figure class="window">
+      <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Parcela</span></div>
+      <img id="shot" src="assets/app-street.webp" width="1600" height="1032" alt="Ulica w Parceli: Twoja działka, domy znajomych i skrzynka na zaproszenia" loading="lazy">
+      <figcaption id="shotText">Stawiasz dom na swojej działce albo pukasz do drzwi znajomego. Skrzynka przyjmie kod od kogoś spoza Twojej sieci.</figcaption>
+    </figure>
   </section>
 
-  <section class="long" data-step="5" data-hour="22">
-    <div class="sheet wide">
-      <h2>Stan techniczny</h2>
-      <p class="big">Dom jest w budowie, ale da się w nim już mieszkać. Wolimy, żebyście wiedzieli, co w nim jeszcze nie działa.</p>
-      <dl class="state">
-        <div><dt>Działa</dt><dd><ul><li>Pokój i czat do ośmiu osób</li><li>Ulica: domy znajomych w tej samej sieci i pukanie bez kodu</li><li>Powrót na swoje miejsce po zerwaniu połączenia</li><li>Wysyłanie zapisu, z kopią Twoich gier</li><li>Porównanie wersji, dodatków i modów</li><li>Pocztówka z każdego wspólnego wieczoru</li><li>Aktualizacje Parceli</li></ul></dd></div>
-        <div><dt>Sprawdzamy w grze</dt><dd><ul><li>Wspólna pauza i prędkość czasu</li><li>Wspólne pieniądze, zakupy i meble</li><li>Gość widzi grę hosta i w nią klika</li><li>Okna z wyborem dla tego, kto steruje Simem</li><li>Budowanie na żywo, także przez gości</li><li>Wygląd Simów z CAS i minigry</li></ul></dd></div>
-        <div><dt>Jeszcze nie</dt><dd><ul><li>Podróże na inne parcele</li><li>Osobna rodzina dla każdego gracza</li><li>Nowa nakładka nad grą</li></ul></dd></div>
-      </dl>
-
-      <div class="two">
-        <section>
-          <h2>Zanim się wprowadzisz</h2>
-          <ol>
-            <li><b>Zainstaluj Parcelę.</b> Instalator nie jest podpisany, więc Windows może pokazać ostrzeżenie. Wybierz wtedy „Więcej informacji” i „Uruchom mimo to”. Starsza Parcela zaktualizuje się sama.</li>
-            <li><b>Połączcie się w jedną sieć.</b> W jednym mieszkaniu już ją macie i zobaczycie swoje domy na ulicy. Przez internet połączcie się wspólną siecią VPN. Jeśli dom nie pojawi się na ulicy, wyślijcie znajomym kod.</li>
-            <li><b>Miejcie tę samą grę.</b> Ta sama wersja The Sims 4 jest konieczna. Dodatki, których ktoś nie ma, trzeba na wspólną grę wyłączyć.</li>
-          </ol>
-        </section>
-        <section>
-          <h2 id="newsTitle">Co się zmieniło</h2>
-          <ul id="news"><li>Lista zmian jest przy <a href="https://github.com/VasstOFC/parcela-app/releases">wydaniach na GitHubie</a>.</li></ul>
-          <a class="get" data-dl href="https://github.com/VasstOFC/parcela-app/releases/latest">Pobierz na Windows</a>
-        </section>
+  <section class="story" id="wieczor">
+    <div class="stage" aria-hidden="true">
+      <div class="glow"></div>
+      <img id="still" src="assets/dom.jpg" alt="" hidden>
+      <div id="scene"></div>
+    </div>
+    <div class="slips">
+      <div class="slip intro" data-step="0" data-hour="16.4">
+        <p class="eyebrow">Jeden wieczór w Parceli</p>
+        <h2>Od pierwszego światła do pocztówki</h2>
+        <p>Przewiń, a nad domem minie wieczór. Możesz go też obrócić myszką.</p>
       </div>
+      <div class="slip" data-step="1" data-hour="17.67"><time>17:40</time><h3>Stawiasz dom</h3><p>Wybierasz zapis gry i otwierasz drzwi. W oknie pali się na razie jedno światło: Twoje.</p></div>
+      <div class="slip" data-step="2" data-hour="18.5"><time>18:30</time><h3>Ktoś puka</h3><p>Znajomi w tej samej sieci widzą Twój dom na swojej ulicy. Słyszysz dzwonek i wpuszczasz jednym kliknięciem. Parcela od razu pokazuje, komu brakuje dodatku albo moda.</p></div>
+      <div class="slip" data-step="3" data-hour="19.4"><time>19:20</time><h3>Wszyscy już są</h3><p>Tak nazywa się przycisk. Każdy dostaje ten sam zapis, a Parcela sprawdza, czy pliki są identyczne. Dopiero wtedy da się uruchomić grę.</p></div>
+      <div class="slip" data-step="4" data-hour="20.6"><time>19:30</time><h3>Gracie</h3><p>Czas stoi, dopóki ostatnia osoba się nie wczyta. Potem pauza i prędkość są wspólne, tak samo pieniądze, zakupy i meble.</p></div>
+      <div class="slip" data-step="5" data-hour="22.5"><time>23:40</time><h3>Pocztówka na koniec</h3><p>Po wspólnym wieczorze Parcela robi pocztówkę: kto grał, jak długo, ile było wiadomości i zrzuty ekranu z gry. Zbiera się z tego Wasza kronika.</p></div>
+    </div>
+  </section>
 
-      <footer>
-        <p>Projekt fanowski, niezwiązany z Electronic Arts ani Maxis i przez nich niezatwierdzony. The Sims jest znakiem towarowym Electronic Arts.</p>
-        <p><a href="https://github.com/VasstOFC/parcela-app/releases">Wszystkie wydania</a></p>
-      </footer>
+  <section class="fridge" id="nakladka">
+    <div class="text">
+      <p class="eyebrow">Nakładka nad grą</p>
+      <h2>Lodówka z magnesami</h2>
+      <p class="sub">Nad grą wiszą magnesy z inicjałami graczy. Wiadomości i powiadomienia przyklejają się jak karteczki, a po chwili same odpadają. Klawisz F9 otwiera drzwi lodówki: czat i ustawienia hosta.</p>
+      <ul class="ticks">
+        <li>Kolor karteczki to kolor gracza</li>
+        <li>Wspólna pauza na start wisi jako duża kartka z listą</li>
+        <li>Przezroczystość i wielkość karteczek ustawiasz suwakiem</li>
+      </ul>
+    </div>
+    <div class="door" id="door" aria-label="Pokaz nakładki" role="img">
+      <div class="game"><div class="lot"></div><div class="lot b"></div><div class="lot c"></div></div>
+      <ul class="mags"><li class="k0">Z</li><li class="k2">O</li><li class="k1">K</li><li class="k5 off">M</li></ul>
+      <div class="notes" id="notes"></div>
+      <span class="f9">F9</span>
+    </div>
+  </section>
+
+  <section class="grid" aria-labelledby="gridTitle">
+    <div class="head">
+      <p class="eyebrow">Co jest w środku</p>
+      <h2 id="gridTitle">Wszystko, czego trzeba na wspólny wieczór</h2>
+    </div>
+    <ul class="cards">
+      <li><span class="ic">🔔</span><h3>Dzwonek zamiast kodów</h3><p>Dom znajomego w tej samej sieci widać na ulicy. Pukasz, on wpuszcza. Kod zostaje na sytuacje, gdy jesteście daleko.</p></li>
+      <li><span class="ic">⏸️</span><h3>Wspólna pauza na start</h3><p>Gra stoi, dopóki wszyscy nie wczytają zapisu i nie potwierdzą, że są gotowi.</p></li>
+      <li><span class="ic">🕒</span><h3>Jeden czas, jedne pieniądze</h3><p>Pauza, prędkość, budżet rodziny, zakupy i meble są takie same u każdego.</p></li>
+      <li><span class="ic">🧳</span><h3>Zapis dla wszystkich</h3><p>Host wysyła zapis jednym przyciskiem. Twoje gry zostają w kopii, zanim cokolwiek się zmieni.</p></li>
+      <li><span class="ic">🧩</span><h3>Dodatki i mody pod kontrolą</h3><p>Przed startem widać, kto ma inną wersję gry, brakujący dodatek albo inny mod.</p></li>
+      <li><span class="ic">🛡️</span><h3>Host decyduje</h3><p>Kupowanie, sprzedawanie, sterowanie cudzymi Simami i budowanie na żywo włączasz każdemu osobno.</p></li>
+      <li><span class="ic">🔌</span><h3>Powrót na miejsce</h3><p>Zerwało połączenie? Parcela wpuści Cię z powrotem na Twoje miejsce w domu.</p></li>
+      <li><span class="ic">⚡</span><h3>Lekka i szybka</h3><p>Napisana w Rust, waży kilkanaście MB i aktualizuje się sama.</p></li>
+    </ul>
+  </section>
+
+  <section class="steps" aria-labelledby="stepsTitle">
+    <div class="head">
+      <p class="eyebrow">Trzy kroki</p>
+      <h2 id="stepsTitle">Zanim się wprowadzicie</h2>
+    </div>
+    <ol>
+      <li><b>Zainstaluj Parcelę</b><p>Instalator nie jest jeszcze podpisany, więc Windows może pokazać ostrzeżenie. Wybierz wtedy „Więcej informacji” i „Uruchom mimo to”. Parcela sama znajdzie grę i włączy w niej mod.</p></li>
+      <li><b>Bądźcie w jednej sieci</b><p>W jednym mieszkaniu już jesteście i zobaczycie swoje domy na ulicy. Przez internet połączcie się wspólną siecią VPN albo wyślijcie znajomym kod pokoju.</p></li>
+      <li><b>Miejcie tę samą grę</b><p>Każdy potrzebuje własnej kopii The Sims 4 w tej samej wersji. Dodatki, których ktoś nie ma, trzeba na wspólną grę wyłączyć. Parcela powie, które.</p></li>
+    </ol>
+  </section>
+
+  <section class="state" aria-labelledby="stateTitle">
+    <div class="head">
+      <p class="eyebrow">Uczciwie</p>
+      <h2 id="stateTitle">Dom jest w budowie, ale da się w nim mieszkać</h2>
+      <p class="sub">To wersja testowa. Wolimy, żebyście wiedzieli, co już działa, a co dopiero sprawdzamy.</p>
+    </div>
+    <div class="cols">
+      <div class="col ok"><h3>Działa</h3><ul><li>Pokój i czat do ośmiu osób</li><li>Ulica i pukanie bez kodu</li><li>Powrót po zerwaniu połączenia</li><li>Wysyłanie zapisu z kopią Twoich gier</li><li>Porównanie wersji, dodatków i modów</li><li>Pocztówki i kronika wieczorów</li><li>Automatyczne aktualizacje</li></ul></div>
+      <div class="col test"><h3>Sprawdzamy w grze</h3><ul><li>Wspólna pauza i prędkość czasu</li><li>Wspólne pieniądze, zakupy i meble</li><li>Gość widzi grę hosta i w nią klika</li><li>Nakładka z magnesami</li><li>Budowanie na żywo</li><li>Wygląd Simów z CAS i minigry</li></ul></div>
+      <div class="col later"><h3>Jeszcze nie</h3><ul><li>Podróże na inne parcele</li><li>Osobna rodzina dla każdego gracza</li><li>Pełna przebudowa trybu budowania</li></ul></div>
+    </div>
+  </section>
+
+  <section class="faq" id="pytania" aria-labelledby="faqTitle">
+    <div class="head"><p class="eyebrow">Pytania</p><h2 id="faqTitle">Zanim zapytasz</h2></div>
+    <details><summary>Czy Parcela jest darmowa?</summary><p>Tak. Nie ma kont, reklam ani abonamentu. Parcela jest projektem fanowskim.</p></details>
+    <details><summary>Czy każdy musi mieć The Sims 4?</summary><p>Tak, każdy gra na własnej, legalnej kopii gry. Parcela nie udostępnia gry, tylko łączy Wasze sesje.</p></details>
+    <details><summary>Czy da się grać przez internet?</summary><p>Tak. Najprościej przez wspólną sieć VPN: wtedy domy pokazują się na ulicy tak jak w jednym mieszkaniu. Można też wysłać kod pokoju, jeśli komputer hosta jest osiągalny dla gości.</p></details>
+    <details><summary>Steam, EA app czy Epic?</summary><p>Wszystkie trzy. Parcela sama znajduje folder gry. Jeśli masz go w nietypowym miejscu, wskażesz go w ustawieniach.</p></details>
+    <details><summary>Co z moimi zapisami i modami?</summary><p>Zanim Parcela położy wspólny zapis w Twojej grze, robi kopię Twoich zapisów. Mody zostają na miejscu, a przed startem widać, czym różnią się od modów innych graczy.</p></details>
+    <details><summary>Dlaczego Windows ostrzega przed instalatorem?</summary><p>Bo instalator nie ma jeszcze płatnego podpisu cyfrowego. Pobieraj Parcelę tylko z tej strony albo z wydań na GitHubie.</p></details>
+    <details><summary>Ile osób może grać naraz?</summary><p>Do ośmiu, tyle ile ma rodzina w The Sims 4. Host może ustawić mniej miejsc.</p></details>
+  </section>
+
+  <section class="final" aria-labelledby="finalTitle">
+    <div class="sky small" id="sky2" aria-hidden="true"></div>
+    <div class="final-in">
+      <h2 id="finalTitle">W Twoim domu jest jeszcze siedem wolnych pokoi</h2>
+      <a class="btn big" data-dl href="https://github.com/VasstOFC/parcela-app/releases/latest">Pobierz Parcelę</a>
+      <p class="fine light"><span id="ver2">Windows 10 i 11, 64-bit</span></p>
+      <div id="newsBox" class="news" hidden><h3 id="newsTitle">Co nowego</h3><ul id="news"></ul></div>
     </div>
   </section>
 </main>
+
+<footer class="foot">
+  <p>Projekt fanowski, niezwiązany z Electronic Arts ani Maxis i przez nich niezatwierdzony. The Sims jest znakiem towarowym Electronic Arts.</p>
+  <p><a href="https://github.com/VasstOFC/parcela-app/releases">Wszystkie wydania</a> · <a href="#top">Do góry</a></p>
+</footer>
+
+<script src="street.js" defer></script>
 <script src="house3d.js" defer></script>
+<script src="muzyka.js" defer></script>
 <script src="strona.js" defer></script>
 </body>
 </html>
