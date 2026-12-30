@@ -171,3 +171,32 @@ if (!reduce && 'IntersectionObserver' in window) {
   const io = new IntersectionObserver((list) => list.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
   els.forEach((el, i) => { el.classList.add('rise'); el.style.transitionDelay = `${(i % 4) * 60}ms`; io.observe(el); });
 }
+
+// --- pytania: odpowiedź rozsuwa się i zsuwa płynnie, zamiast wskakiwać ---
+for (const d of document.querySelectorAll('.faq details')) {
+  const sum = d.querySelector('summary');
+  const ans = d.querySelector('.ans');
+  let anim = null;
+  sum.addEventListener('click', (e) => {
+    if (reduce || !ans.animate) return;
+    e.preventDefault();
+    const from = `${d.offsetHeight}px`;
+    anim?.cancel();
+    if (d.open && !d.classList.contains('opening')) {
+      // zamykanie: wysokość do samego pytania, potem zdejmujemy open
+      d.classList.add('closing');
+      const to = `${sum.offsetHeight}px`;
+      anim = d.animate({ height: [from, to] }, { duration: 300, easing: 'cubic-bezier(.4,0,.2,1)' });
+      anim.onfinish = () => { d.open = false; d.classList.remove('closing'); anim = null; };
+      anim.oncancel = () => d.classList.remove('closing');
+    } else {
+      d.classList.remove('closing');
+      d.open = true;
+      d.classList.add('opening');
+      const to = `${sum.offsetHeight + ans.offsetHeight}px`;
+      anim = d.animate({ height: [from, to] }, { duration: 380, easing: 'cubic-bezier(.2,.8,.2,1)' });
+      anim.onfinish = () => { d.classList.remove('opening'); anim = null; };
+      anim.oncancel = () => d.classList.remove('opening');
+    }
+  });
+}
