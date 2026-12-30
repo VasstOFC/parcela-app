@@ -1,16 +1,19 @@
 {
-  "version": "2.0.0",
-  "date": "2026-12-29",
+  "version": "2.0.1",
+  "date": "2026-12-30",
   "notes": [
-    "Parcela jest teraz programem w Rust (Tauri 2) zamiast Electronu: plik ma kilkanaście MB zamiast ok. 150 MB, startuje szybciej i zużywa mniej pamięci. Mod jedzie w środku programu, więc launcher zawsze wkłada do gry pasującą wersję",
-    "Nowy start: ulica. Niebo zmienia się z porą dnia za oknem, a domy znajomych z tej samej sieci pojawiają się na niej same. Okna w domu świecą, gdy ktoś jest w środku",
-    "Dzwonek: do domu na ulicy można zapukać bez kodu. Host słyszy dzwonek i wpuszcza jednym kliknięciem albo odprawia. Kod zaproszenia działa jak dawniej (skrzynka na zaproszenia), także między sieciami. Pukanie można wyłączyć w ustawieniach",
-    "Nowa nakładka nad grą: gracze to magnesy w swoich kolorach, a wiadomości i zdarzenia przypinają się jak karteczki na lodówce i po chwili same odpadają. Wspólna pauza wisi jako duża kartka, a F9 otwiera drzwi lodówki z czatem",
-    "Kronika: po wspólnej grze Parcela pokazuje pocztówkę z wieczoru (kto grał, jak długo, ile wiadomości i przebudów, zrzuty ekranu zrobione w tym czasie). Ostatnie wieczory są na ulicy",
-    "Ctrl+Z za gościa działa bez PowerShella, wprost przez Windows, więc antywirus nie powinien już pytać",
-    "Ustawienia przechodzą same z poprzedniej Parceli. Gracze z Parcelą 1.x i 2.0 rozmawiają tym samym protokołem, ale do wspólnej gry potrzebna jest ta sama wersja"
+    "Mod Parceli jest w folderze Mods tylko na czas wspólnej gry. Launcher wkłada go, gdy host zamknie listę graczy, a usuwa po zamknięciu gry, także po Alt+F4 i awarii. Gdy w tym czasie wyłączy się też launcher, posprząta po ponownym uruchomieniu",
+    "Zwykła gra bez Parceli nie wczytuje już jej moda. Mod zostawiony na stałe przez starsze wersje znika przy pierwszym uruchomieniu",
+    "Parcela usuwa tylko pliki, które sama wgrała, i tylko wtedy, gdy nikt ich nie zmienił. Inne mody i dziennik Parcela.log zostają",
+    "Jeśli Simsy działały już przed startem wspólnej gry, launcher prosi, żeby je zamknąć i uruchomić ponownie",
+    "Wspólny zapis ma w menu gry nazwę „Parcela: …” i u wszystkich, także u hosta, leży w jednym stałym miejscu. Nie da się go pomylić z własnym zapisem o tej samej nazwie, a wspólna pauza na start pokazuje, gdy ktoś wczytał inny",
+    "Poprawka ważna dla Twoich zapisów: wspólny zapis miał w środku numer slotu hosta, więc „Zapisz” w grze potrafiło nadpisać u gościa jego własny zapis o tym numerze. Teraz numer w pliku zgadza się z miejscem, w którym leży, a sam zapis ma świeżą datę i jest na górze listy",
+    "Zablokowana sprzedaż: przedmiot wraca do gry gracza także wtedy, gdy w pierwszej chwili nie dało się go postawić",
+    "Czat i stan pokoju nie przychodzą już podwójnie po ponownym połączeniu",
+    "Minigry wiszą nad grą u wszystkich graczy, a host zaczyna je pod F9",
+    "Nowa strona Parceli z ulicą, zrzutami launchera, pokazem nakładki i cichą muzyką w tle"
   ],
-  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.0/Parcela-Setup-2.0.0.exe",
-  "size": 4028925,
-  "sha256": "7195a97c9ceb425379f01d54a005aae78951efab530f4f1218c66146cfb59a6e"
+  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.1/Parcela-Setup-2.0.1.exe",
+  "size": 4082142,
+  "sha256": "bfe6bb8cf07bc4d6b402fb20bea85b30512e82c3a162548949cae3986eafac63"
 }
