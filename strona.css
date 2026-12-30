@@ -172,9 +172,16 @@ main>section{padding:clamp(80px,11vw,140px) clamp(20px,4vw,48px) 0}
 .faq details{background:var(--card);border-radius:14px;margin-bottom:10px;box-shadow:0 1px 0 var(--line)}
 .faq summary{cursor:pointer;list-style:none;padding:18px 54px 18px 22px;font:700 1.1rem Gabarito,sans-serif;position:relative}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:1.6rem;font-weight:500;color:var(--go);transition:transform .2s}
+.faq summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:1.6rem;font-weight:500;color:var(--go);transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
 .faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq details{overflow:hidden;transition:box-shadow .25s,background .25s}
+.faq details[open]{box-shadow:0 1px 0 var(--line),0 12px 28px rgba(30,30,60,.08)}
+.faq summary{transition:color .2s}
+.faq summary:hover{color:var(--go2)}
+.faq .ans{overflow:hidden}
 .faq details p{padding:0 22px 20px;color:var(--soft)}
+.faq details.opening p{animation:ans .35s ease both}
+@keyframes ans{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 
 /* koniec */
 .final{position:relative;margin-top:clamp(80px,11vw,140px);padding:0!important;color:#fff;overflow:hidden;background:var(--night)}
