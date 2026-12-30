@@ -1,30 +1,12 @@
 {
-  "version": "2.0.3",
+  "version": "2.0.4",
   "date": "2026-12-30",
   "notes": [
-    "Mod Parceli zostaje w folderze Mods co najmniej 3 minuty po wgraniu, nawet gdy sklep długo uruchamia grę",
-    "„Zbierz logi” zawiera też dziennik launchera: kiedy mod został wgrany, kiedy usunięty i czy gra działała. Łatwiej znaleźć przyczynę, gdy gra wystartuje bez moda",
-    "Nastroje Simów są u wszystkich takie jak u hosta i wygasają razem z nimi, zamiast utknąć u gościa na „0 minut”",
-    "Kariera wybrana przez gracza jest widoczna u wszystkich, a okno wyboru kariery (i inne okna wyboru z listy) pokazuje się temu, kto steruje Simem",
-    "Gość może przerwać całą czynność swojego Sima krzyżykiem w kolejce, także gdy ogląda grę hosta",
-    "Ping w launcherze pokazuje opóźnienie sieci. Wcześniej rósł, gdy w tym samym czasie szło dużo danych, np. przy pobieraniu wspólnego zapisu po dołączeniu",
-    "Okno zakupu (książki, katalog z regału i podobne) nie pauzuje już gry wszystkim. Do innych graczy idzie tylko pauza albo bieg wciśnięty przez gracza",
-    "Simowie u gości szybciej robią to samo co u hosta: nowa czynność zaczyna się od razu, a stara jest przerywana, zamiast czekać, aż Sim ją skończy",
-    "Host ma pod F9 przycisk „Napraw Sima”: wybierasz Sima z listy, a Parcela resetuje go jak kod sims.reset (przerywa wszystko i stawia go na najbliższym wolnym miejscu). Bez kodów i bez testingcheats",
-    "Zapis wspólnej gry jednym przyciskiem: „Zapisz grę” pod F9 albo „Zapisz teraz” w launcherze. Goście nie muszą niczego wczytywać od nowa, a w czacie widać, że host zapisał grę",
-    "Autozapis co 30 minut. Przy każdym zapisie Parcela odkłada kopię (12 ostatnich). W launcherze, w części „Wspólny zapis gry”, kopię można przywrócić po skończonej grze",
-    "„Przywołaj do mnie” pod F9: Sim, który utknął albo się zgubił, staje obok Sima hosta",
-    "Reakcje nad grą: 👋 👏 ❤️ 🎉 💃 pod F9 wyskakują u wszystkich na karteczce",
-    "Kropka przy każdym graczu nad grą pokazuje jakość połączenia: zielona do 100 ms, żółta do 250 ms, czerwona powyżej",
-    "Host może wyrzucić gracza prosto z nakładki (drugie kliknięcie potwierdza)",
-    "Nowa minigra „Awans” i „Wyzwanie tygodnia”, czyli co tydzień inna minigra",
-    "Pocztówka po wieczorze pokazuje, co osiągnęli Simowie (awanse, umiejętności, nowi przyjaciele) i kto wygrał minigry. Przycisk „Kopiuj opis” daje tekst do wysłania znajomym",
-    "Gdy gra z Parcelą już działa (np. po powrocie do pokoju po zerwanym połączeniu), launcher nie uruchamia jej od nowa i nie każe wczytywać zapisu",
-    "Pod F9 opcje hosta są zwinięte, a karteczka minigry jest mniejsza, gdy lodówka jest otwarta, żeby wszystko się mieściło",
-    "Gdy Sim idzie do pracy u hosta, u gości też wychodzi do pracy. Wcześniej został u nich w domu, a gra pokazywała, że się spóźnia",
-    "Mniej błędów w logu gościa przy wychodzeniu z gry do menu: Parcela nie rusza wtedy już obiektów na parceli"
+    "Gość widzi u siebie dokładnie dane Simów z gry hosta: nastroje, potrzeby, karierę i powiadomienia z avatarami. Jego własna, zatrzymana gra nie podmienia już tych paneli, więc nie ma nastrojów na „0 minut” ani spóźnień, których u hosta nie ma",
+    "Wspólna pauza na starcie wyłapuje starszą kopię wspólnego zapisu: gdy u gościa stoi wyraźnie inna liczba rzeczy niż u hosta, gra nie rusza i karteczka mówi, że trzeba wczytać zapis hosta",
+    "Launcher hosta mówi, dlaczego gość ma „własną grę” (tryb budowania, wczytywanie, błąd obrazu). Po błędach obraz hosta sam próbuje znowu po 2 minutach, zamiast wyłączyć się do końca gry"
   ],
-  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.3/Parcela-Setup-2.0.3.exe",
-  "size": 4113051,
-  "sha256": "fa8fa076e2abe227506eb2ec22f331c7390da5af890242c9f2b961257dc8e185"
+  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.4/Parcela-Setup-2.0.4.exe",
+  "size": 4127894,
+  "sha256": "103db9ee9ddae15cc58169b8598821d2e1ae81ee40d696227f6a87585fccf2c7"
 }
