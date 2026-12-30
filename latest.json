@@ -1,19 +1,17 @@
 {
-  "version": "2.0.1",
+  "version": "2.0.2",
   "date": "2026-12-30",
   "notes": [
-    "Mod Parceli jest w folderze Mods tylko na czas wspólnej gry. Launcher wkłada go, gdy host zamknie listę graczy, a usuwa po zamknięciu gry, także po Alt+F4 i awarii. Gdy w tym czasie wyłączy się też launcher, posprząta po ponownym uruchomieniu",
-    "Zwykła gra bez Parceli nie wczytuje już jej moda. Mod zostawiony na stałe przez starsze wersje znika przy pierwszym uruchomieniu",
-    "Parcela usuwa tylko pliki, które sama wgrała, i tylko wtedy, gdy nikt ich nie zmienił. Inne mody i dziennik Parcela.log zostają",
-    "Jeśli Simsy działały już przed startem wspólnej gry, launcher prosi, żeby je zamknąć i uruchomić ponownie",
-    "Wspólny zapis ma w menu gry nazwę „Parcela: …” i u wszystkich, także u hosta, leży w jednym stałym miejscu. Nie da się go pomylić z własnym zapisem o tej samej nazwie, a wspólna pauza na start pokazuje, gdy ktoś wczytał inny",
-    "Poprawka ważna dla Twoich zapisów: wspólny zapis miał w środku numer slotu hosta, więc „Zapisz” w grze potrafiło nadpisać u gościa jego własny zapis o tym numerze. Teraz numer w pliku zgadza się z miejscem, w którym leży, a sam zapis ma świeżą datę i jest na górze listy",
-    "Zablokowana sprzedaż: przedmiot wraca do gry gracza także wtedy, gdy w pierwszej chwili nie dało się go postawić",
-    "Czat i stan pokoju nie przychodzą już podwójnie po ponownym połączeniu",
-    "Minigry wiszą nad grą u wszystkich graczy, a host zaczyna je pod F9",
-    "Nowa strona Parceli z ulicą, zrzutami launchera, pokazem nakładki i cichą muzyką w tle"
+    "Mod Parceli zostaje w folderze Mods co najmniej 3 minuty po wgraniu, nawet gdy sklep długo uruchamia grę",
+    "„Zbierz logi” zawiera też dziennik launchera: kiedy mod został wgrany, kiedy usunięty i czy gra działała. Łatwiej znaleźć przyczynę, gdy gra wystartuje bez moda",
+    "Nastroje Simów są u wszystkich takie jak u hosta i wygasają razem z nimi, zamiast utknąć u gościa na „0 minut”",
+    "Kariera wybrana przez gracza jest widoczna u wszystkich, a okno wyboru kariery (i inne okna wyboru z listy) pokazuje się temu, kto steruje Simem",
+    "Gość może przerwać całą czynność swojego Sima krzyżykiem w kolejce, także gdy ogląda grę hosta",
+    "Ping w launcherze pokazuje opóźnienie sieci. Wcześniej rósł, gdy w tym samym czasie szło dużo danych, np. przy pobieraniu wspólnego zapisu po dołączeniu",
+    "Okno zakupu (książki, katalog z regału i podobne) nie pauzuje już gry wszystkim. Do innych graczy idzie tylko pauza albo bieg wciśnięty przez gracza",
+    "Simowie u gości szybciej robią to samo co u hosta: nowa czynność zaczyna się od razu, a stara jest przerywana, zamiast czekać, aż Sim ją skończy"
   ],
-  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.1/Parcela-Setup-2.0.1.exe",
-  "size": 4082142,
-  "sha256": "bfe6bb8cf07bc4d6b402fb20bea85b30512e82c3a162548949cae3986eafac63"
+  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.2/Parcela-Setup-2.0.2.exe",
+  "size": 4089225,
+  "sha256": "e39bb8318353c02fae13b668a587bf2f5767b2996fb264e6837d4103a8ff78fe"
 }
