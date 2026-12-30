@@ -1,11 +1,16 @@
 {
-  "version": "2.0.5",
+  "version": "2.0.6",
   "date": "2026-12-30",
   "notes": [
-    "Nowe uprawnienie „Opcje hosta pod F9”: gość sam naprawia i przywołuje Simów (do swojego Sima), zapisuje grę i zaczyna minigry. Nie może wyrzucać graczy ani zmieniać uprawnień. Działa tylko w tej sesji, za każdym razem włączasz je od nowa",
-    "Host zapamiętuje uprawnienia gości: przy następnym wejściu ten sam gracz dostaje te same ustawienia (poza opcjami hosta)"
+    "Nowa wersja Parceli widać od razu na ekranie wyboru pokoju: zielony przycisk „Zaktualizuj do …”, bez wchodzenia w ustawienia. Parcela sprawdza aktualizacje zaraz po starcie, a nie dopiero po pół godzinie",
+    "Przycisk ustawień ma ikonkę zębatki i podpis „Ustawienia”",
+    "Wspólny zapis wczytuje się sam w menu głównym: po starcie gry przez Parcelę i po „Host wysłał nowy zapis”. Gdy Parcela nie rozpozna wersji gry, wystarczy wybrać zapis z listy jak dotąd",
+    "Dodatki, których ktoś w pokoju nie ma, są wyłączane na czas wspólnej gry (start przez Steam i bezpośrednio). Mniej brakujących mebli i dziwnych nastrojów",
+    "Panele gry dla gości oglądających grę hosta: wyjazdy i harmonogramy, małe firmy, dynastie i notatnik zmieniają grę hosta, a nie tylko zatrzymaną grę gościa",
+    "Przekazanie hosta: w „Opcjach” gracza przycisk „Przekaż mu hosta”. Parcela zapisuje grę, wysyła zapis wszystkim, nowy host otwiera pokój, a reszta przechodzi do niego sama i wczytuje wspólny zapis",
+    "Gdy Sim innego gracza używa przedmiotu, który wybrałeś, dostajesz o tym informację, a Twój Sim czeka na swoją kolej"
   ],
-  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.5/Parcela-Setup-2.0.5.exe",
-  "size": 4135585,
-  "sha256": "39e548a41e65317b2ea579eb9f9b1243a93ef3f20e47b32d165d551dcf7ee598"
+  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.6/Parcela-Setup-2.0.6.exe",
+  "size": 4160575,
+  "sha256": "4de57eaa19498f07d75e2b6f0004190f70b084e9236263987a48b8d50805e8f2"
 }
