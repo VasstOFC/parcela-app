@@ -1,10 +1,15 @@
 {
-  "version": "2.0.7",
-  "date": "2026-12-30",
+  "version": "2.0.8",
+  "date": "2026-12-31",
   "notes": [
-    "Poprawka ważna dla 2.0.6: w waszej wersji gry jedna z komend paneli nie jest funkcją i przez nią mod nie podpinał żadnych kliknięć gości (menu kołowe, okna, przeciąganie). Teraz taka komenda jest pomijana, a każda podpina się osobno"
+    "Budować może naraz tylko jedna osoba. Kto wejdzie w tryb budowania jako drugi, tego Parcela od razu z niego wyrzuca i mówi, kto teraz buduje. Gdy gra go nie wypuści, host i tak nie przyjmie jego zmian, a Parcela próbuje dalej co kilka sekund",
+    "Duży, półprzezroczysty, powoli pulsujący komunikat na środku ekranu, gdy ktoś buduje („Ola buduje”) i gdy trzeba potwierdzić start gry („Potwierdź start”), napisany zwykłą, wyraźną czcionką. Przy starcie ma przycisk „Jestem gotowy” do kliknięcia od razu; poza tym nie zasłania kliknięć w grze",
+    "Nowy wygląd w stylu Malvo App: głęboka czerń, fioletowe przyciski, pikselowa czcionka Pixelify Sans. Ulica, pokój, ustawienia, okna i nakładka w grze (F9) mają ten sam styl",
+    "W ustawieniach „Czcionka”: pikselowa albo zwykła. Kody pokoi zawsze są pisane zwykłą czcionką, żeby 5 nie myliło się z S, a 2 z Z",
+    "Przycisk „Zapomnij” na tabliczce „Ostatnio u…” nie wychodzi już poza tabliczkę",
+    "Ekwipunek pod obrazem hosta: panel pokazuje rzeczy, które Sim ma naprawdę w grze hosta (także książki kupione czy podniesione w trakcie gry), więc da się je kliknąć i np. czytać. Znaczek „nowe”, sprzedaż z ekwipunku i ulubione też dzieją się u hosta, a sprzedaż wymaga zgody hosta jak przy przeciąganiu"
   ],
-  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.7/Parcela-Setup-2.0.7.exe",
-  "size": 4160031,
-  "sha256": "6ec936a5430dbdeba4f028214cb0665bee1fd2daa60756e80420e149167ffca7"
+  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.8/Parcela-Setup-2.0.8.exe",
+  "size": 4197624,
+  "sha256": "8c57e84b722762a340e4eb410edc8f470d223d2fd29010d622afeba215410d00"
 }
