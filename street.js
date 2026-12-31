@@ -3,17 +3,18 @@
 const Street = (() => {
   const NS = 'http://www.w3.org/2000/svg';
   const ROOF = ['#f2a93b', '#e8604f', '#3d8fd6', '#37a08a', '#9b6ad6', '#d6589a', '#7a8a2e', '#5b6b8c'];
-  const WALL = ['#fff3dc', '#ffe3dc', '#e2efff', '#dcf4ee', '#efe4ff', '#ffe3f1', '#eef2d8', '#e6eaf3'];
+  const WALL = ['#33302c', '#352c2e', '#2b303a', '#2a3332', '#312c3a', '#352c33', '#30322a', '#2e2f35'];
 
   // pora dnia: [od godziny, kolory nieba od góry do dołu, czy świecą latarnie, napis]
+  // Niebo w stylu Malvo: zawsze głęboka czerń z delikatnym fioletem, pora dnia zmienia tylko odcień przy horyzoncie
   const TIMES = [
-    [0, ['#0b1230', '#18224a', '#2b3566'], true, 'Dobranoc'],
-    [5, ['#2a3566', '#8c6f9c', '#f3b48c'], true, 'Dzień dobry'],
-    [7, ['#5f9fe0', '#9cc7f0', '#dceefa'], false, 'Dzień dobry'],
-    [12, ['#4f94de', '#8fc0f0', '#d7ecfb'], false, 'Miłego popołudnia'],
-    [17, ['#3d4f8f', '#b97c8c', '#f6b584'], true, 'Dobry wieczór'],
-    [20, ['#121a3d', '#28346a', '#4b4f86'], true, 'Dobry wieczór'],
-    [23, ['#0b1230', '#18224a', '#2b3566'], true, 'Dobranoc'],
+    [0, ['#070709', '#0b0b0e', '#15121c'], true, 'Dobranoc'],
+    [5, ['#070709', '#0e0c12', '#221a2a'], true, 'Dzień dobry'],
+    [7, ['#08080b', '#100f15', '#1e1a28'], false, 'Dzień dobry'],
+    [12, ['#08080b', '#100f15', '#1e1a28'], false, 'Miłego popołudnia'],
+    [17, ['#070709', '#0e0c12', '#241a2c'], true, 'Dobry wieczór'],
+    [20, ['#070709', '#0b0b0e', '#17131f'], true, 'Dobry wieczór'],
+    [23, ['#070709', '#0b0b0e', '#15121c'], true, 'Dobranoc'],
   ];
   const now = () => new Date();
   function time(d = now()) {
@@ -34,21 +35,21 @@ const Street = (() => {
     const day = t.hour >= 6 && t.hour < 20;
     const f = day ? (t.hour - 6) / 14 : ((t.hour + 24 - 20) % 24) / 10;
     const cx = 620 + f * (w - 1240), cy = 330 - Math.sin(f * Math.PI) * 230;
-    const stars = t.night || t.hour < 6 ? Array.from({ length: 90 }, () => `<circle cx="${(r() * w).toFixed(0)}" cy="${(r() * 520).toFixed(0)}" r="${(r() * 1.4 + 0.4).toFixed(1)}" fill="#fff" opacity="${(r() * 0.6 + 0.3).toFixed(2)}"/>`).join('') : '';
+    const stars = true ? Array.from({ length: 90 }, () => `<circle cx="${(r() * w).toFixed(0)}" cy="${(r() * 520).toFixed(0)}" r="${(r() * 1.4 + 0.4).toFixed(1)}" fill="#fff" opacity="${(r() * 0.6 + 0.3).toFixed(2)}"/>`).join('') : '';
     const orb = day
-      ? `<circle cx="${cx}" cy="${cy}" r="70" fill="#fff4c9" opacity=".25"/><circle cx="${cx}" cy="${cy}" r="42" fill="#ffe28a"/>`
-      : `<circle cx="${cx}" cy="${cy}" r="34" fill="#f4f1de"/><circle cx="${cx + 13}" cy="${cy - 9}" r="30" fill="${t.sky[0]}"/>`;
+      ? `<circle cx="${cx}" cy="${cy}" r="70" fill="#cba6f7" opacity=".08"/><circle cx="${cx}" cy="${cy}" r="40" fill="#e6d3fb" opacity=".9"/>`
+      : `<circle cx="${cx}" cy="${cy}" r="34" fill="#e6d3fb"/><circle cx="${cx + 13}" cy="${cy - 9}" r="30" fill="${t.sky[0]}"/>`;
     const hill = (y, amp, col, seed) => {
       const q = rnd(seed); let d = `M0 ${hgt} L0 ${y}`;
       for (let x = 0; x <= w; x += 200) d += ` Q${x + 100} ${y - amp * (0.5 + q())} ${x + 200} ${y}`;
       return `<path d="${d} L${w} ${hgt}Z" fill="${col}"/>`;
     };
-    const dark = t.night || t.hour < 6;
+    const dark = true;
     const clouds = !dark ? [0, 1, 2, 3].map((i) => { const x = (r() * w), y = 80 + r() * 200; return `<g opacity=".8" fill="#fff"><ellipse cx="${x}" cy="${y}" rx="90" ry="22"/><ellipse cx="${x + 50}" cy="${y - 14}" rx="54" ry="24"/><ellipse cx="${x - 40}" cy="${y - 8}" rx="40" ry="18"/></g>`; }).join('') : '';
     el.innerHTML = `<svg viewBox="0 0 ${w} ${hgt}" preserveAspectRatio="xMidYMax slice" xmlns="${NS}">
       <defs><linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${t.sky[0]}"/><stop offset=".6" stop-color="${t.sky[1]}"/><stop offset="1" stop-color="${t.sky[2]}"/></linearGradient></defs>
       <rect width="${w}" height="${hgt}" fill="url(#skyg)"/>${stars}${orb}${clouds}
-      ${hill(560, 90, dark ? '#1d2a4f' : '#7fae8a', 3)}${hill(640, 70, dark ? '#16213f' : '#5f9a6d', 9)}${hill(720, 40, dark ? '#111a33' : '#4b8459', 13)}
+      ${hill(560, 90, '#141219', 3)}${hill(640, 70, '#0f0e13', 9)}${hill(720, 40, '#0b0a0e', 13)}
     </svg>`;
     document.body.classList.toggle('streetnight', !!t.lamps);
     return t;
@@ -62,7 +63,7 @@ const Street = (() => {
     for (let i = 0; i < Math.min(8, seats); i++) {
       const x = 46 + (i % cols) * 44, y = 118 + Math.floor(i / cols) * 46;
       const on = i < lit;
-      win.push(`<rect x="${x}" y="${y}" width="28" height="30" rx="4" fill="${on ? '#ffd36e' : '#3a4266'}" ${on ? 'filter="url(#glow)"' : ''}/><path d="M${x + 14} ${y}V${y + 30}M${x} ${y + 15}H${x + 28}" stroke="${wall}" stroke-width="2.5"/>`);
+      win.push(`<rect x="${x}" y="${y}" width="28" height="30" rx="4" fill="${on ? '#ffd36e' : '#17171c'}" ${on ? 'filter="url(#glow)"' : ''}/><path d="M${x + 14} ${y}V${y + 30}M${x} ${y + 15}H${x + 28}" stroke="${wall}" stroke-width="2.5"/>`);
     }
     const r = rnd(seed);
     const bushes = [0, 1, 2].map((i) => `<circle cx="${20 + i * 12 + r() * 6}" cy="${232 - r() * 6}" r="${11 + r() * 5}" fill="#4f9a5f"/>`).join('')
