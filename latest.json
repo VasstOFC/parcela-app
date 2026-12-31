@@ -1,15 +1,15 @@
 {
-  "version": "2.0.8",
+  "version": "2.0.9",
   "date": "2026-12-31",
   "notes": [
-    "Budować może naraz tylko jedna osoba. Kto wejdzie w tryb budowania jako drugi, tego Parcela od razu z niego wyrzuca i mówi, kto teraz buduje. Gdy gra go nie wypuści, host i tak nie przyjmie jego zmian, a Parcela próbuje dalej co kilka sekund",
-    "Duży, półprzezroczysty, powoli pulsujący komunikat na środku ekranu, gdy ktoś buduje („Ola buduje”) i gdy trzeba potwierdzić start gry („Potwierdź start”), napisany zwykłą, wyraźną czcionką. Przy starcie ma przycisk „Jestem gotowy” do kliknięcia od razu; poza tym nie zasłania kliknięć w grze",
-    "Nowy wygląd w stylu Malvo App: głęboka czerń, fioletowe przyciski, pikselowa czcionka Pixelify Sans. Ulica, pokój, ustawienia, okna i nakładka w grze (F9) mają ten sam styl",
-    "W ustawieniach „Czcionka”: pikselowa albo zwykła. Kody pokoi zawsze są pisane zwykłą czcionką, żeby 5 nie myliło się z S, a 2 z Z",
-    "Przycisk „Zapomnij” na tabliczce „Ostatnio u…” nie wychodzi już poza tabliczkę",
-    "Ekwipunek pod obrazem hosta: panel pokazuje rzeczy, które Sim ma naprawdę w grze hosta (także książki kupione czy podniesione w trakcie gry), więc da się je kliknąć i np. czytać. Znaczek „nowe”, sprzedaż z ekwipunku i ulubione też dzieją się u hosta, a sprzedaż wymaga zgody hosta jak przy przeciąganiu"
+    "Mod musi być dokładnie w wersji Parceli. Parcela nie uruchomi gry, jeśli po wgraniu w folderze Mods nie ma właściwego moda albo jeśli instalator złożono ze starego moda",
+    "Gdy w grze działa mod w innej wersji (np. gra włączona jeszcze przez starą Parcelę), Parcela go nie przyjmuje i mówi, co zrobić: zamknąć Simsy i uruchomić je przyciskiem w Parceli",
+    "Host nie zacznie gry, dopóki ktoś ma mod Parceli w innej wersji niż on",
+    "Budujący widzi teraz małą plakietkę „Budujesz” u góry ekranu, między narzędziami budowania a przyciskami w prawym rogu, a nie duży komunikat na środku",
+    "Podróż na inną parcelę: mod nie próbuje już stawiać obiektów, gdy gra zamyka starą parcelę. Wcześniej w logu było wtedy kilkanaście błędów create_object",
+    "W logu nie ma już wpisów „pauza w grze” przy każdym wejściu w tryb budowania"
   ],
-  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.8/Parcela-Setup-2.0.8.exe",
-  "size": 4197624,
-  "sha256": "8c57e84b722762a340e4eb410edc8f470d223d2fd29010d622afeba215410d00"
+  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.9/Parcela-Setup-2.0.9.exe",
+  "size": 4203599,
+  "sha256": "0aee1b55a5ef53629c4921b53a9d2a81f8e1b47cc71dd9816c9af0210892a3a7"
 }
