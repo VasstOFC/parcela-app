@@ -1,15 +1,12 @@
 {
-  "version": "2.0.9",
-  "date": "2026-12-31",
+  "version": "2.0.10",
+  "date": "2027-01-02",
   "notes": [
-    "Mod musi być dokładnie w wersji Parceli. Parcela nie uruchomi gry, jeśli po wgraniu w folderze Mods nie ma właściwego moda albo jeśli instalator złożono ze starego moda",
-    "Gdy w grze działa mod w innej wersji (np. gra włączona jeszcze przez starą Parcelę), Parcela go nie przyjmuje i mówi, co zrobić: zamknąć Simsy i uruchomić je przyciskiem w Parceli",
-    "Host nie zacznie gry, dopóki ktoś ma mod Parceli w innej wersji niż on",
-    "Budujący widzi teraz małą plakietkę „Budujesz” u góry ekranu, między narzędziami budowania a przyciskami w prawym rogu, a nie duży komunikat na środku",
-    "Podróż na inną parcelę: mod nie próbuje już stawiać obiektów, gdy gra zamyka starą parcelę. Wcześniej w logu było wtedy kilkanaście błędów create_object",
-    "W logu nie ma już wpisów „pauza w grze” przy każdym wejściu w tryb budowania"
+    "Gdy okno Parceli się wysypie (biały albo szary ekran „Nie można otworzyć tej strony”, np. po kłopocie ze sterownikiem grafiki), Parcela sama je odświeża po kilkunastu sekundach i wraca do pokoju, w którym jesteś. Gra i pokój działają w tym czasie dalej",
+    "Naprawione wczytywanie innej rodziny niż wybrana: świeże zapisy z nowszej wersji gry nie dawały się przygotować do wspólnej gry, a gra wczytywała wtedy wspólny zapis z poprzedniej sesji. Teraz takie zapisy działają, a gdy zapisu naprawdę nie da się przygotować, Parcela mówi to od razu i nic nie wysyła",
+    "Gra z EA app: Parcela rozpoznaje ją także wtedy, gdy w plikach gry jest wpis sklepu „EA” albo „Origin”, i włącza ją z pliku gry (EA app sama się wtedy uruchamia). W logu widać, przez co Parcela włączała grę"
   ],
-  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.9/Parcela-Setup-2.0.9.exe",
-  "size": 4203599,
-  "sha256": "0aee1b55a5ef53629c4921b53a9d2a81f8e1b47cc71dd9816c9af0210892a3a7"
+  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.10/Parcela-Setup-2.0.10.exe",
+  "size": 4203753,
+  "sha256": "29b7c702f6ec1ed79818dae89f528fd7a75f86a3a671747063622a79b33b5dc3"
 }
