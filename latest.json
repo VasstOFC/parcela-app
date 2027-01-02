@@ -1,12 +1,20 @@
 {
-  "version": "2.0.10",
+  "version": "2.0.11",
   "date": "2027-01-02",
   "notes": [
-    "Gdy okno Parceli się wysypie (biały albo szary ekran „Nie można otworzyć tej strony”, np. po kłopocie ze sterownikiem grafiki), Parcela sama je odświeża po kilkunastu sekundach i wraca do pokoju, w którym jesteś. Gra i pokój działają w tym czasie dalej",
-    "Naprawione wczytywanie innej rodziny niż wybrana: świeże zapisy z nowszej wersji gry nie dawały się przygotować do wspólnej gry, a gra wczytywała wtedy wspólny zapis z poprzedniej sesji. Teraz takie zapisy działają, a gdy zapisu naprawdę nie da się przygotować, Parcela mówi to od razu i nic nie wysyła",
-    "Gra z EA app: Parcela rozpoznaje ją także wtedy, gdy w plikach gry jest wpis sklepu „EA” albo „Origin”, i włącza ją z pliku gry (EA app sama się wtedy uruchamia). W logu widać, przez co Parcela włączała grę"
+    "Własne menu główne Parceli zamiast menu EA: logo, lista graczy z pokoju z informacją, czyja gra już działa, przycisk „Dołącz do gry” i „Wyjdź z gry” z potwierdzeniem. Wspólny zapis nie wczytuje się już sam: wczytuje się po kliknięciu „Dołącz do gry”, pod ekranem ładowania Parceli z podpowiedziami. Ekran Parceli zasłania też start gry i podróże na inne parcele. Gdy ładowanie trwa bardzo długo, pojawia się „Zajrzyj do gry”. Gdy menu nie da się pokazać, zostaje menu EA i zapis wczytuje się sam jak dawniej. Menu i nakładkę w grze wyłącza się razem w Ustawieniach",
+    "Nakładka rysowana w samej grze zamiast w oknie nad nią: gracze, karteczki, czat pod F9, opcje hosta, pauza i komunikaty („Potwierdź start” z przyciskiem, „Ola buduje”). Nie wisi nad innymi programami przy Alt+Tab i działa na pełnym ekranie. Gdy F9 jest otwarte, klawisze piszą w czacie, a kliknięcie w grę obok panelu go zamyka. Gdy nakładki w grze nie da się uruchomić, Parcela sama wraca do nakładki w oknie. Można ją wyłączyć w Ustawieniach („Nakładka rysowana w grze”)",
+    "Alt+Tab: nakładka i komunikaty Parceli chowają się, gdy przełączysz się z gry na inny program, i wracają, gdy wrócisz do gry. Wcześniej wisiały nad przeglądarką czy Discordem",
+    "Parcela sama znajduje folder gry z zapisami i modami także wtedy, gdy Dokumenty są przeniesione do OneDrive albo gra jest w innym języku („Die Sims 4”, „Les Sims 4”…). Wcześniej u takich graczy mod i wspólny zapis lądowały w folderze, którego gra nie czyta: mod się nie łączył, a zapisu „Parcela: …” nie było w grze",
+    "Ustawienia → „Zapisy i mody” → „Wskaż”: gdy wskażesz Dokumenty albo folder „Electronic Arts”, Parcela sama zejdzie do folderu gry. Folderu bez zapisów gry nie da się już ustawić",
+    "Odcisk domu (pomysł z CTS4P): host co minutę i po wyjściu z budowania porównuje ściany, podłogi i pokoje z każdym gościem. Gdy dom gościa różni się trzy razy z rzędu, a nikt w tym czasie nie buduje, gość sam dostaje zapis hosta. Wcześniej taki rozjazd (np. ściana, której gość nie umiał odtworzyć) zostawał do końca gry",
+    "Gość odtwarza ściany hosta bez sprawdzania swoich pieniędzy (pomysł z CTS4P): za ściany płaci host, a gra gościa z chwilowo niższą kwotą nie odmawia już takiej ściany i nie trzeba wysyłać całego zapisu",
+    "Simowie u gościa nie wracają już na miejsce z początku gry i nie stoją w T-pose po wyjściu z trybu budowania. Gdy gość ogląda obraz hosta, jego gra stoi, a Simowie gościa i tak stoją tam, gdzie u hosta (jak w S4OM). Po powrocie do własnego obrazu zaczynają od spokojnego stania zamiast od zamrożonej w połowie animacji",
+    "Praca Simów u gościa: gdy Sim u hosta idzie do pracy, u gościa też idzie. W obecnej wersji gry to nie działało, więc u gościa Sim był „w pracy” tylko na pasku rodziny, a jego gra dalej trzymała go w domu. Simowie znikali, stali w T-pose albo wracali na miejsce z początku gry",
+    "Host nie wysyła już bez potrzeby zapisu od nowa zaraz po dołączeniu gościa. Parcela brała wszystkie wspólne przedmioty za różnice („350 obiektów inaczej”), chociaż gość miał ten sam dom. Teraz liczą się tylko naprawdę inne przedmioty pod tym samym numerem",
+    "Gdy folder gry z zapisami jest ustawiony źle, Parcela nie uruchomi gry i powie, co poprawić. Wcześniej gra ruszała bez moda i z inną rodziną"
   ],
-  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.10/Parcela-Setup-2.0.10.exe",
-  "size": 4203753,
-  "sha256": "29b7c702f6ec1ed79818dae89f528fd7a75f86a3a671747063622a79b33b5dc3"
+  "url": "https://github.com/VasstOFC/parcela-app/releases/download/v2.0.11/Parcela-Setup-2.0.11.exe",
+  "size": 4606184,
+  "sha256": "78a52ed96ec86a03ede16465cac9f5920504d377fc77d79aef668ca2eea9de81"
 }
